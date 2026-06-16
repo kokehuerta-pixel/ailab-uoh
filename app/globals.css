@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-primary: hsl(205, 50%, 6%);
+  --color-card: hsl(205, 35%, 11%);
+  --color-accent-violet: hsl(205, 100%, 50%); /* Azul UOH */
+  --color-accent-cyan: hsl(190, 100%, 45%);   /* Celeste UOH */
+  --color-accent-cobre: hsl(28, 100%, 58%);    /* Cobre UOH */
+  --color-text-main: hsl(210, 40%, 98%);
+  --color-text-sec: hsl(215, 20%, 75%);
+  --color-safe: hsl(142, 76%, 45%);
+  --color-safe-text: hsl(142, 85%, 75%);
+  --color-caution: hsl(38, 92%, 50%);
+  --color-caution-text: hsl(38, 95%, 75%);
+  --color-risk: hsl(350, 89%, 60%);
+  --color-risk-text: hsl(350, 95%, 80%);
+  --color-accent-violet-text: hsl(205, 100%, 75%);
+
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-outfit), sans-serif;
+}
+
+body {
+  background-color: var(--color-primary);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-accent-cyan) !important;
+  outline-offset: 2px !important;
+}
+
+/* Glassmorphism core component styling */
+.glass-card {
+  background-color: var(--color-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: var(--color-accent-violet);
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 117, 201, 0.25);
+}
